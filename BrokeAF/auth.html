@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/3.0.0/uicons-bold-rounded/css/uicons-bold-rounded.css"
+    />
+    <title>BrokeAF - Personal Budget & Finances</title>
+  </head>
+  <body
+    class="min-h-screen bg-base-200 flex items-center justify-center px-4 font-lexend"
+  >
+    <div class="w-full max-w-md bg-base-100 shadow-xl rounded-lg p-8 space-y-6">
+      <h1
+        class="text-5xl font-bold text-primary text-center font-calsans mb-12"
+      >
+        <span class="text-base-content">Broke</span>AF
+      </h1>
+      <div role="tablist" class="tabs tabs-sm w-full mb-6 tabs-box mx-auto">
+        <a role="tab" class="tab tab-active w-1/2" id="loginBtn">Login</a>
+        <a role="tab" class="tab w-1/2" id="signupBtn">Sign Up</a>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="space-y-4">
+        <div>
+          <label class="label"
+            ><span class="label-text text-sm">Email</span></label
+          >
+          <input
+            type="email"
+            class="input input-bordered w-full"
+            placeholder="you@email.com"
+          />
+        </div>
+        <div>
+          <label class="label"
+            ><span class="label-text text-sm">Password</span></label
+          >
+          <input
+            type="password"
+            class="input input-bordered w-full"
+            placeholder="••••••••"
+          />
+        </div>
+        <p class="text-right text-xs"><a href="">Forgot Password?</a></p>
+        <button class="btn btn-primary w-full mt-4">Log In</button>
+      </form>
+
+      <!-- Sign Up Form -->
+      <form id="signupForm" class="space-y-4 hidden">
+        <div>
+          <label class="label"
+            ><span class="label-text text-sm">Email</span></label
+          >
+          <input
+            type="email"
+            class="input input-bordered w-full"
+            placeholder="you@email.com"
+          />
+        </div>
+        <div>
+          <label class="label"
+            ><span class="label-text text-sm">Password</span></label
+          >
+          <input
+            type="password"
+            class="input input-bordered w-full"
+            placeholder="••••••••"
+          />
+        </div>
+        <div>
+          <label class="label"
+            ><span class="label-text text-sm">Confirm Password</span></label
+          >
+          <input
+            type="password"
+            class="input input-bordered w-full"
+            placeholder="••••••••"
+          />
+        </div>
+        <button class="btn btn-primary w-full mt-6">Sign Up</button>
+      </form>
+    </div>
+
+    <script>
+      const loginTab = document.getElementById("loginBtn");
+      const signupTab = document.getElementById("signupBtn");
+      const loginForm = document.getElementById("loginForm");
+      const signupForm = document.getElementById("signupForm");
+
+      loginTab.addEventListener("click", () => {
+        loginTab.classList.add("tab-active");
+        signupTab.classList.remove("tab-active");
+        loginForm.classList.remove("hidden");
+        signupForm.classList.add("hidden");
+      });
+
+      signupTab.addEventListener("click", () => {
+        signupTab.classList.add("tab-active");
+        loginTab.classList.remove("tab-active");
+        signupForm.classList.remove("hidden");
+        loginForm.classList.add("hidden");
+      });
+    </script>
+  </body>
+</html>

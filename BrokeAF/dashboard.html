@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/3.0.0/uicons-bold-rounded/css/uicons-bold-rounded.css"
+    />
+    <title>BrokeAF - Personal Budget & Finances</title>
+  </head>
+  <body class="bg-base-200 min-h-screen font-lexend">
+    <!-- Layout Container -->
+    <div class="flex min-h-screen">
+      <!-- Sidebar -->
+      <aside class="w-64 bg-base-100 shadow-md flex flex-col px-4 py-6">
+        <h1 class="text-2xl font-bold mb-6 font-calsans">
+          Broke<span class="text-primary">AF</span>
+        </h1>
+        <nav class="space-y-2">
+          <a
+            href="dashboard.html"
+            class="btn active btn-primary justify-start w-full"
+            ><i class="fi fi-br-apps-add pt-1"></i>Dashboard</a
+          >
+          <a href="accounts.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-bank pt-1"></i>Accounts</a
+          >
+          <a href="transactions.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-receipt pt-1"></i>Transactions</a
+          >
+          <a href="budgets.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-calculator-money pt-1"></i>Budgets</a
+          >
+          <a href="goals.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-piggy-bank pt-1"></i>Goals</a
+          >
+          <a href="reports.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-file-invoice-dollar pt-1"></i>Reports</a
+          >
+          <a href="settings.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-user-gear pt-1"></i>Settings</a
+          >
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-6 space-y-6">
+        <!-- Header -->
+        <div class="flex justify-between items-center">
+          <h2 class="text-3xl font-semibold">Dashboard</h2>
+          <div class="flex items-center gap-2">
+            <span class="text-sm">Hi, [User]</span>
+            <div class="avatar">
+              <div class="w-8 rounded-full">
+                <img src="https://i.pravatar.cc/40" alt="user avatar" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="card bg-base-100 shadow">
+            <div class="card-body">
+              <p class="card-title text-2xl">Current Balance</p>
+              <p class="text-3xl font-thin">$1,250.00</p>
+            </div>
+          </div>
+          <div class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">This Month’s Budget</h3>
+              <p class="text-2xl font-bold">$2,000.00</p>
+              <progress
+                class="progress progress-primary w-full"
+                value="60"
+                max="100"
+              ></progress>
+              <p class="text-sm mt-1">60% used</p>
+            </div>
+          </div>
+          <div class="card bg-base-100 shadow">
+            <div class="card-body">
+              <p class="card-title text-2xl">Remaining</p>
+              <p class="text-3xl font-thin">$1,250.00</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Transactions Placeholder -->
+        <div class="card bg-base-100 shadow">
+          <div class="card-body">
+            <h3 class="card-title mb-2">Recent Transactions</h3>
+            <ul class="divide-y divide-base-300 text-sm">
+              <li class="py-2 flex justify-between">
+                <span>Spotify</span>
+                <span class="text-error">–$9.99</span>
+              </li>
+              <li class="py-2 flex justify-between">
+                <span>Groceries</span>
+                <span class="text-error">–$42.30</span>
+              </li>
+              <li class="py-2 flex justify-between">
+                <span>Freelance Payment</span>
+                <span class="text-success">+$500.00</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

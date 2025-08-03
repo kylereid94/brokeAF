@@ -1,0 +1,76 @@
+🔧 SITE STRUCTURE (Top-Level Pages)
+Dashboard
+- Overview of spending, income, savings, and budget progress.
+- Summary charts or progress bars.
+
+Transactions
+- List and categorize all income and expense entries.
+- Add, edit, delete transactions.
+- Filter by date, category, amount.
+
+Budgets
+- Set monthly/weekly budgets per category (e.g., Food, Rent, Entertainment).
+- Track actual vs. planned.
+
+Accounts
+- Track balances across checking, savings, credit cards, etc.
+- Optional: Connect bank APIs or manually update balances.
+
+Reports
+- Visual charts over time (monthly trends, category breakdowns, etc.).
+- Export CSV or PDF reports.
+
+Goals
+- Create and track savings goals (e.g., vacation, emergency fund).
+- Visual progress toward each goal.
+
+Settings / Profile
+- Set currency, default views, notification preferences, dark/light mode.
+- Account info or login options.
+
+
+**USER FLOW**
+
+*First-Time User Onboarding*
+Landing Page (optional if public)
+- Brief app pitch with screenshots.
+- “Sign Up / Log In” CTA.
+
+*Sign Up / Log In*
+- Email + password or third-party auth (e.g., Google).
+- Redirect to onboarding.
+
+*Onboarding Steps*
+- Name + preferred currency.
+- Set up first account (e.g., “Checking – $1,000”).
+- Set monthly income.
+- ptionally import past transactions (if feature exists).
+- Set up first 3-5 budget categories.
+- Redirect to Dashboard
+
+**Recurring User Flow**
+*Daily Use*
+- Open Dashboard.
+- Click “Add Transaction” (quick form).
+- Review budget progress.
+
+*Weekly Use*
+- Adjust or recategorize transactions.
+- Add new budget categories or tweak limits.
+
+*Monthly Use*
+- Review Reports page.
+- Set new budget for next month (option to auto-carry over).
+- Adjust income, savings goals.
+
+**ADDITIONAL FEATURES**
+- Recurring Transactions
+- Set up rent, subscriptions, paychecks.
+- Debt Tracking
+- Track loans or credit card payoffs.
+- Net Worth Overview
+- Show total assets minus liabilities.
+- Notifications
+- Overspending alerts or reminders.
+- Gamification
+- Earn badges for saving streaks, staying under budget, etc.

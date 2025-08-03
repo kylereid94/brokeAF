@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/3.0.0/uicons-bold-rounded/css/uicons-bold-rounded.css"
+    />
+    <title>BrokeAF - Accounts</title>
+  </head>
+  <body class="bg-base-200 min-h-screen font-lexend">
+    <div class="flex min-h-screen">
+      <!-- Sidebar -->
+      <aside class="w-64 bg-base-100 shadow-md flex flex-col px-4 py-6">
+        <h1 class="text-2xl font-bold mb-6 font-calsans">
+          Broke<span class="text-primary">AF</span>
+        </h1>
+        <nav class="space-y-2">
+          <a href="dashboard.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-apps-add pt-1"></i>Dashboard</a
+          >
+          <a
+            href="accounts.html"
+            class="btn active btn-primary justify-start w-full"
+            ><i class="fi fi-br-bank pt-1"></i>Accounts</a
+          >
+          <a href="transactions.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-receipt pt-1"></i>Transactions</a
+          >
+          <a href="budgets.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-calculator-money pt-1"></i>Budgets</a
+          >
+          <a href="goals.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-piggy-bank pt-1"></i>Goals</a
+          >
+          <a href="reports.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-file-invoice-dollar pt-1"></i>Reports</a
+          >
+          <a href="settings.html" class="btn btn-ghost justify-start w-full"
+            ><i class="fi fi-br-user-gear pt-1"></i>Settings</a
+          >
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-6 space-y-6">
+        <!-- Header -->
+        <div class="flex justify-between items-center">
+          <h2 class="text-3xl font-semibold">Accounts</h2>
+          <button class="btn btn-primary">
+            <i class="fi fi-br-plus"></i>
+            Add Account
+          </button>
+        </div>
+
+        <!-- Account Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">Checking</h3>
+              <p class="text-2xl font-bold text-success">$1,250.00</p>
+            </div>
+          </div>
+          <div class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">Savings</h3>
+              <p class="text-2xl font-bold text-success">$3,800.00</p>
+            </div>
+          </div>
+          <div class="card bg-base-100 shadow">
+            <div class="card-body">
+              <h3 class="card-title">Credit Card</h3>
+              <p class="text-2xl font-bold text-error">–$650.00</p>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

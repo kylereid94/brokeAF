@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link href="src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/3.0.0/uicons-bold-rounded/css/uicons-bold-rounded.css"
+    />
+    <title>BrokeAF - New Account Setup</title>
+  </head>
+  <body
+    class="bg-base-200 min-h-screen flex items-center justify-center px-4 font-lexend"
+  >
+    <div class="w-full max-w-xl bg-base-100 shadow-xl rounded-lg p-8 space-y-6">
+      <h1 class="text-3xl font-bold text-center">
+        Welcome to <span class="text-primary">BrokeAF</span>
+      </h1>
+      <form id="onboardingForm" class="space-y-6">
+        <!-- Step 1: Name + Currency -->
+        <div class="onboarding-step" data-step="1">
+          <h2 class="text-xl font-semibold mb-4">Let’s get to know you!</h2>
+          <input
+            type="text"
+            placeholder="Your name"
+            class="input input-bordered w-full mb-4 h-12"
+          />
+          <select class="select select-bordered w-full h-12">
+            <option selected value="USD">USD – $</option>
+            <option value="EUR">EUR – €</option>
+            <option value="GBP">GBP – £</option>
+            <option value="JPY">JPY – ¥</option>
+          </select>
+        </div>
+
+        <!-- Step 2: First Account -->
+        <div class="onboarding-step hidden" data-step="2">
+          <h2 class="text-xl font-semibold mb-4">Set up your first account</h2>
+          <input
+            type="text"
+            placeholder="Account name (e.g., Checking)"
+            class="input input-bordered w-full mb-4 h-12"
+          />
+          <input
+            type="number"
+            placeholder="Starting balance"
+            class="input input-bordered w-full h-12"
+          />
+        </div>
+
+        <!-- Step 3: Monthly Income -->
+        <div class="onboarding-step hidden" data-step="3">
+          <h2 class="text-xl font-semibold mb-4">Monthly income</h2>
+          <input
+            type="number"
+            placeholder="What do you make each month?"
+            class="input input-bordered w-full h-12"
+          />
+        </div>
+
+        <!-- Step 4: Import Transactions -->
+        <div class="onboarding-step hidden" data-step="4">
+          <h2 class="text-xl font-semibold mb-4">
+            Want to import past transactions?
+          </h2>
+          <div class="form-control">
+            <label class="cursor-pointer label">
+              <input type="checkbox" class="checkbox checkbox-primary" />
+              <span class="label-text">Yes, import from my bank</span>
+            </label>
+            <br />
+            <label class="cursor-pointer label">
+              <input type="checkbox" class="checkbox" checked />
+              <span class="label-text">No thanks, I’ll start fresh</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Step 5: Budget Categories -->
+        <div class="onboarding-step hidden" data-step="5">
+          <h2 class="text-xl font-semibold mb-4">Set your budget categories</h2>
+          <p class="mb-2 text-sm">
+            Enter 3–5 things you spend money on (Food, Rent, Vibes…)
+          </p>
+          <div class="space-y-2">
+            <input
+              type="text"
+              placeholder="Category 1"
+              class="input input-bordered w-full h-12"
+            />
+            <input
+              type="text"
+              placeholder="Category 2"
+              class="input input-bordered w-full h-12"
+            />
+            <input
+              type="text"
+              placeholder="Category 3"
+              class="input input-bordered w-full h-12"
+            />
+            <input
+              type="text"
+              placeholder="Category 4 (optional)"
+              class="input input-bordered w-full h-12"
+            />
+            <input
+              type="text"
+              placeholder="Category 5 (optional)"
+              class="input input-bordered w-full h-12"
+            />
+          </div>
+        </div>
+
+        <!-- Step 6: Done -->
+        <div class="onboarding-step hidden text-center" data-step="6">
+          <h2 class="text-xl font-semibold mb-4">You’re all set!</h2>
+          <p class="mb-6">
+            Let’s head to your dashboard and start managing that broke life
+            responsibly.
+          </p>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="flex justify-between">
+          <button type="button" id="backBtn" class="btn btn-outline" disabled>
+            Back
+          </button>
+          <button type="button" id="nextBtn" class="btn btn-primary">
+            Next
+          </button>
+        </div>
+      </form>
+    </div>
+    <script>
+      const steps = document.querySelectorAll(".onboarding-step");
+      const nextBtn = document.getElementById("nextBtn");
+      const backBtn = document.getElementById("backBtn");
+      let currentStep = 1;
+
+      function showStep(step) {
+        steps.forEach((div) => {
+          div.classList.toggle("hidden", div.dataset.step != step);
+        });
+        backBtn.disabled = step === 1;
+        nextBtn.textContent =
+          step === steps.length ? "Go to Dashboard" : "Next";
+      }
+
+      nextBtn.addEventListener("click", () => {
+        if (currentStep < steps.length) {
+          currentStep++;
+          showStep(currentStep);
+        } else {
+          // Simulate dashboard redirect
+          window.location.href = "dashboard.html"; // Replace with your actual dashboard page
+        }
+      });
+
+      backBtn.addEventListener("click", () => {
+        if (currentStep > 1) {
+          currentStep--;
+          showStep(currentStep);
+        }
+      });
+
+      showStep(currentStep);
+    </script>
+  </body>
+</html>
